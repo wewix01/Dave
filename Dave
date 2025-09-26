@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dave A. Guimary - Professional Portfolio</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Font: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-gradient-to-br from-blue-50 to-indigo-100 min-h-screen flex items-center justify-center p-4 md:p-8">
+
+    <!-- Main portfolio container -->
+    <div class="w-full max-w-4xl mx-auto bg-white rounded-3xl shadow-2xl overflow-hidden p-6 md:p-12">
+        
+        <!-- Header Section -->
+        <header class="text-center mb-8">
+            <h1 class="text-4xl md:text-5xl font-extrabold text-gray-800 leading-tight">Dave A. Guimary</h1>
+            <p class="mt-3 text-lg text-gray-600 max-w-2xl mx-auto">
+                A customer-focused professional with a strong background in hospitality and customer service. Eager to leverage skills in guest relations, food and beverage service, and client communication to contribute to a progressive and challenging work environment.
+            </p>
+            <div class="mt-6 flex flex-col sm:flex-row justify-center items-center space-y-2 sm:space-y-0 sm:space-x-6 text-gray-700">
+                <div class="flex items-center space-x-2">
+                    <svg class="w-5 h-5 text-indigo-500" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"></path></svg>
+                    <span>Basak Ibabo, Agus, Lapu-Lapu City</span>
+                </div>
+                <a href="tel:+639674367517" class="flex items-center space-x-2 hover:text-indigo-500 transition-colors">
+                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.774a11.096 11.096 0 005.416 5.416l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"></path></svg>
+                    <span>(+63) 9674367517</span>
+                </a>
+                <a href="mailto:dave_guimary@yahoo.com" class="flex items-center space-x-2 hover:text-indigo-500 transition-colors">
+                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z"></path><path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z"></path></svg>
+                    <span>dave_guimary@yahoo.com</span>
+                </a>
+            </div>
+        </header>
+
+        <!-- Main Content Sections -->
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 mt-10">
+
+            <!-- Skills Section -->
+            <section class="lg:col-span-2 bg-gray-50 p-6 rounded-2xl shadow-inner">
+                <h2 class="text-2xl font-bold text-gray-800 border-b-2 border-indigo-400 pb-2 mb-4">Skills</h2>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div class="flex items-center p-3 bg-white rounded-xl shadow-md transition-transform transform hover:scale-105">
+                        <svg class="w-8 h-8 text-blue-500" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path d="M10 2a6 6 0 00-6 6v3.586l-.707.707A1 1 0 004 14h12a1 1 0 00.707-1.707L16 11.586V8a6 6 0 00-6-6zM10 18a3 3 0 110-6 3 3 0 010 6z"></path></svg>
+                        <span class="ml-4 font-medium text-gray-700">Hospitality:</span>
+                        <span class="ml-2 text-gray-500">Expert in hotel services, food preparation, and food and beverage service.</span>
+                    </div>
+                    <div class="flex items-center p-3 bg-white rounded-xl shadow-md transition-transform transform hover:scale-105">
+                        <svg class="w-8 h-8 text-green-500" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path d="M9 6a3 3 0 11-6 0 3 3 0 016 0zM17.555 4.792a.5.5 0 01.445.445l.592 2.368a.5.5 0 01-.157.481l-1.895 1.516a.5.5 0 01-.634-.143l-1.579-2.074a.5.5 0 01.11-.649l2.368-.592a.5.5 0 01.481.157zM15 11a3 3 0 11-6 0 3 3 0 016 0zM15 15a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                        <span class="ml-4 font-medium text-gray-700">Customer Service:</span>
+                        <span class="ml-2 text-gray-500">Skilled in providing excellent guest service and handling client interactions.</span>
+                    </div>
+                    <div class="flex items-center p-3 bg-white rounded-xl shadow-md transition-transform transform hover:scale-105">
+                        <svg class="w-8 h-8 text-purple-500" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path d="M13 10a1 1 0 01-1 1H7a1 1 0 110-2h5a1 1 0 011 1z"></path><path fill-rule="evenodd" d="M15 7a1 1 0 011 1v6a1 1 0 01-1 1h-2a1 1 0 01-1-1V8a1 1 0 011-1h2zM9 7a1 1 0 011 1v6a1 1 0 01-1 1H7a1 1 0 01-1-1V8a1 1 0 011-1h2zM3 7a1 1 0 011 1v6a1 1 0 01-1 1H2a1 1 0 01-1-1V8a1 1 0 011-1h1z" clip-rule="evenodd"></path></svg>
+                        <span class="ml-4 font-medium text-gray-700">Communication:</span>
+                        <span class="ml-2 text-gray-500">Strong ability to coordinate and interact effectively with team members and clients.</span>
+                    </div>
+                    <div class="flex items-center p-3 bg-white rounded-xl shadow-md transition-transform transform hover:scale-105">
+                        <svg class="w-8 h-8 text-red-500" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M3 17a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zM6.293 6.707a1 1 0 010-1.414L9 3.586V2h2v1.586l2.707 2.707a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0l-4-4z" clip-rule="evenodd"></path></svg>
+                        <span class="ml-4 font-medium text-gray-700">Adaptability:</span>
+                        <span class="ml-2 text-gray-500">Flexible and able to work with minimal supervision in various environments.</span>
+                    </div>
+                    <div class="flex items-center p-3 bg-white rounded-xl shadow-md transition-transform transform hover:scale-105">
+                        <svg class="w-8 h-8 text-yellow-500" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path d="M10 2a8 8 0 100 16 8 8 0 000-16zm-1 13a1 1 0 112 0 1 1 0 01-2 0zM10 4a1 1 0 011 1v5a1 1 0 01-2 0V5a1 1 0 011-1z"></path></svg>
+                        <span class="ml-4 font-medium text-gray-700">Technical:</span>
+                        <span class="ml-2 text-gray-500">Proficient in computer operations.</span>
+                    </div>
+                </div>
+            </section>
+        
+            <!-- Experience & Education Section -->
+            <section class="lg:col-span-1">
+                <!-- Work Experience -->
+                <div class="bg-gray-50 p-6 rounded-2xl shadow-inner mb-8">
+                    <h2 class="text-2xl font-bold text-gray-800 border-b-2 border-indigo-400 pb-2 mb-4">Work Experience</h2>
+                    <div class="space-y-6">
+                        <div>
+                            <h3 class="text-lg font-semibold text-gray-700">Outbound Call Center Agent</h3>
+                            <p class="text-gray-500 text-sm">JICC (Japan Intertrade Call center Corporation) | June 2021 – May 2022</p>
+                            <ul class="list-disc list-inside mt-2 text-gray-600 space-y-1">
+                                <li>Engaged with clients to provide information and address inquiries.</li>
+                                <li>Utilized strong communication and interpersonal skills to build rapport with customers.</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h3 class="text-lg font-semibold text-gray-700">Banquet</h3>
+                            <p class="text-gray-500 text-sm">Radisson Blu Cebu | February 2019 – March 2020</p>
+                            <ul class="list-disc list-inside mt-2 text-gray-600 space-y-1">
+                                <li>Prepared and served food to guests, ensuring a high level of service.</li>
+                                <li>Maintained high standards of service and followed all instructions precisely.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Education -->
+                <div class="bg-gray-50 p-6 rounded-2xl shadow-inner">
+                    <h2 class="text-2xl font-bold text-gray-800 border-b-2 border-indigo-400 pb-2 mb-4">Education</h2>
+                    <div class="space-y-4">
+                        <div>
+                            <h3 class="text-lg font-semibold text-gray-700">Bachelor of Science in Hotel and Restaurant Management</h3>
+                            <p class="text-gray-500 text-sm">University of Cebu, Lapu-Lapu & Mandaue</p>
+                            <p class="text-gray-500 text-sm">Undergrad: 2013 - 2015</p>
+                        </div>
+                        <div>
+                            <h3 class="text-lg font-semibold text-gray-700">Become a Customer Service Specialist</h3>
+                            <p class="text-gray-500 text-sm">LinkedIn Learning | 2021</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+    </div>
+</body>
+</html>
